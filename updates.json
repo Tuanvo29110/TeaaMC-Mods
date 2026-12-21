@@ -2,44 +2,44 @@
   "schemaVersion": 1,
   "versions": {
     "1.21.4": {
-      "build": 60,
-      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-60/TeaaMC-1.21.4.jar",
-      "sha256": "819861a37c009084223611e130553989a1832fe425306b6f5b80a6434b6b1427"
+      "build": 64,
+      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-64/TeaaMC-1.21.4.jar",
+      "sha256": "fb4dd07e2318905655e772b5c42f8fbd9d9ac31e054d4eedfd2f092af3f47048"
     },
     "1.21.6": {
-      "build": 60,
-      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-60/TeaaMC-1.21.6.jar",
-      "sha256": "27909fccd86db38784339967256006663ccc7fdde68abe0a5285c23782516f4e"
+      "build": 64,
+      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-64/TeaaMC-1.21.6.jar",
+      "sha256": "92c77f0bf5b7232525c91ea9c45a9821209d4d9d6c27179ce0970c247a887e40"
     },
     "1.21.8": {
-      "build": 60,
-      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-60/TeaaMC-1.21.8.jar",
-      "sha256": "3565188d97d8fc7198d633649869c5aaed3132aa36672646cd197e86f91a6e7f"
+      "build": 64,
+      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-64/TeaaMC-1.21.8.jar",
+      "sha256": "1ab72ad851ead38060b1741b24cd0a31f6bb9f83c756bb9428cf69b364b3d840"
     },
     "1.21.11": {
-      "build": 60,
-      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-60/TeaaMC-1.21.11.jar",
-      "sha256": "93445eab8790139178fe63fb5db61850e7cc64a59c39d83e3a55db9c04490474"
+      "build": 64,
+      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-64/TeaaMC-1.21.11.jar",
+      "sha256": "d8354bc4842041e7d1e2836facfbd996795ebfb54324f59b949d9d5e39a05832"
     },
     "26.1.2": {
-      "build": 60,
-      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-60/TeaaMC-26.1.2.jar",
-      "sha256": "623e561462d9b1a19bc5122fd480d0a9d44dfe8b39ae8aa5b06543bbfba25051"
+      "build": 64,
+      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-64/TeaaMC-26.1.2.jar",
+      "sha256": "b5e09d45c59a1d0deea9f3fd290cf9a92fa3897fc0c613eb2fd571757c4c2f95"
     },
     "26.2": {
-      "build": 60,
-      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-60/TeaaMC-26.2.jar",
-      "sha256": "704f9851e6a0457c940f9fb31cbdfe63db79ceee966fa254597bde132d665cae"
+      "build": 64,
+      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-64/TeaaMC-26.2.jar",
+      "sha256": "631d24926f62afaf0d69891694d88d8eaebcc0514304c50c5b409550341ed01c"
     },
     "26.3": {
-      "build": 60,
-      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-60/TeaaMC-26.3.jar",
-      "sha256": "fb6a4716876c5e0d2c47f424db95aa91cdc820070d21a4ec87a448aa5d414b5e"
+      "build": 64,
+      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-64/TeaaMC-26.3.jar",
+      "sha256": "0ecc9d7a8e1e8bfbae63be74a11e772478698902fcc3a59d3d6e026c686dfcc9"
     },
     "26.4": {
-      "build": 60,
-      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-60/TeaaMC-26.4.jar",
-      "sha256": "1b353c7ea8ffda23e7c7f6eecb5cdcd323b7116838adaf0f4fea00b2026823c1"
+      "build": 64,
+      "url": "https://github.com/Tuanvo29110/TeaaMC-Mods/releases/download/build-64/TeaaMC-26.4.jar",
+      "sha256": "6c3e0a9fdf317f5008b45b4f78f1482a96899f30e39a859266cd720c6cb4737c"
     }
   }
 }
